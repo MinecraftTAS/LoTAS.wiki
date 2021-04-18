@@ -28,6 +28,8 @@ If you need help with a feature, click on the respective Page.
 
 All versions from 1.8.9 to 1.12.2 are programmed using Forge.
 Download an installer for Forge from here: [Minecraft Forge](http://files.minecraftforge.net/)
+
 After installing, download the Mod from here: [LoTAS Releases](https://github.com/MCPfannkuchenYT/LoTAS/releases)
+
 Open your .minecraft folder, open the windows bar and type `%AppData%\.minecraft\`.
 In the opened Folder, create a new folder called `mods`, and drag the Mod into the folder.
