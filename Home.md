@@ -24,6 +24,11 @@ If you need help with a feature, click on the respective Page.
 * [AI Rig](https://github.com/MCPfannkuchenYT/LoTAS/wiki/AI-Rig)
 * [Misc](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Misc)
 
+# TAS Challenges
+
+If you have no Ideas for TASes, you can train your skills in TAS Challenges. These will appear as Worlds in the World Selection Gui. 
+TAS Challenges are challenges where you compete against other players to beat a Map as fast as possible. 
+
 # Installation
 
 All versions from 1.8.9 to 1.12.2 are programmed using Forge.
