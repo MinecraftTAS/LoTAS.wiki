@@ -9,20 +9,20 @@ You use a mod called Tickrate Changer (implemented), to slow down the Game. Norm
 
 ## How do I get a Demo File out of my TAS?
 You cannot create a Demo File, for that you need a different mod, which is currently being worked on.
-You can only record a Video and edit that. Go to this page, for some Video Editing Tips.
+You can only record a Video and edit that. Go to [this](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Editing-Tips) page, for some Video Editing Tips.
 
 # Tools for TASing
 This Mod comes with a lot of features, that all have their own Wiki-Page.
 If you need help with a feature, click on the respective Page.
 
-* Tickrate Changer
-* Savestates
-* Dupe Mod
-* Drop Manipulation
-* Dragon Phase Manipulator
-* Entity Spawner
-* AI Rig
-* Misc
+* [Tickrate Changer](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Tickrate-Changer)
+* [Savestates](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Savestates)
+* [Dupe Mod](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Dupe-Mod)
+* [Drop Manipulation](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Drop-Manipulation)
+* [Dragon Phase Manipulator](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Dragon-Phase-Manipulator)
+* [Entity Spawner](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Entity-Spawner)
+* [AI Rig](https://github.com/MCPfannkuchenYT/LoTAS/wiki/AI-Rig)
+* [Misc](https://github.com/MCPfannkuchenYT/LoTAS/wiki/Misc)
 
 # Installation
 
