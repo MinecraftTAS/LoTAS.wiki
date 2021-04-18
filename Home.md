@@ -22,9 +22,7 @@ If you need help with a feature, click on the respective Page.
 * Dragon Phase Manipulator
 * Entity Spawner
 * AI Rig
-* Seeds Menu
-* Configuration Menu
-* TAS Challenges
+* Misc
 
 # Installation
 
