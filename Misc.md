@@ -33,3 +33,7 @@ Some Parts of LoTAS can be configured to your liking. When clicking onto `Config
 # Tick Indicator
 
 There is a special Tick Indicator when on Tickrate 5 or lower, it will flash every second tick (Appear in the First Tick, and Dissappear in the Next one). This is especially useful when making Portals, to avoid Bug Lava 
+
+# Pearl Delay
+
+In the Configuration Menu, there is an option to disable the Ender Pearl Delay. Doing so will silently reconnect you from the server
