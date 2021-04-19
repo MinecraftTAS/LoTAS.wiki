@@ -37,3 +37,7 @@ There is a special Tick Indicator when on Tickrate 5 or lower, it will flash eve
 # Pearl Delay
 
 In the Configuration Menu, there is an option to disable the Ender Pearl Delay. Doing so will silently reconnect you from the server
+
+# No Unbreaking Damage
+
+In the Configuration Menu, there is an option to disable the Item Damage. Doing so will disable Item Damage on Items with Unbreaking
