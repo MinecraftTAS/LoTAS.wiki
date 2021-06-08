@@ -38,3 +38,5 @@ After installing, download the Mod from here: [LoTAS Releases](https://github.co
 
 Open your .minecraft folder, open the windows bar and type `%AppData%\.minecraft\`.
 In the opened Folder, create a new folder called `mods`, and drag the Mod into the folder.
+
+Please enter the Configuration and check out advancedMove and glitchedMode, this shows a lot of new features
