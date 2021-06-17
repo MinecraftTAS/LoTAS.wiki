@@ -33,6 +33,8 @@ TAS Challenges are challenges where you compete against other players to beat a 
 
 All versions from 1.8.9 to 1.12.2 are programmed using Forge.
 Download an installer for Forge from here: [Minecraft Forge](http://files.minecraftforge.net/)
+All versions after 1.12.2, eg 1.14.4 - 1.16.5 are programmed using Fabric
+Download Fabric Installer And API from here: [Fabric](http://fabricmc.net/)
 
 After installing, download the Mod from here: [LoTAS Releases](https://github.com/MCPfannkuchenYT/LoTAS/releases)
 
